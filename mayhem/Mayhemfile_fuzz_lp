@@ -1,0 +1,10 @@
+project: savantenvs/Cbc
+target: fuzz_lp
+cmds:
+  - cmd: /mayhem/fuzz_lp
+    libfuzzer: true
+    timeout: 10
+    max_length: 8192
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_lp/testsuite

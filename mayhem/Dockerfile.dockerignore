@@ -1,0 +1,6 @@
+# Build context for `docker build -f mayhem/Dockerfile .` (BuildKit uses this file in preference to a
+# root .dockerignore). .git is deliberately KEPT: the image must carry the full mayhem-branch history.
+# Excluded: local out-of-tree build trees and the binaries/reports mayhem/build.sh and test.sh write.
+mayhem/build/
+/fuzz_*
+/ctrf-report.json

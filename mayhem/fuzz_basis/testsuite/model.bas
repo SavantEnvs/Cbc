@@ -1,0 +1,6 @@
+NAME          FUZZMIP
+ XU X1        LIM1
+ XL Y1        LIM4
+ UL X2
+ LL X3
+ENDATA

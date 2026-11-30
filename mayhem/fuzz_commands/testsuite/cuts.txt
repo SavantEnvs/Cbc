@@ -1,0 +1,1 @@
+-gomoryCuts force -probingCuts root -nodeStrategy depth -integerTolerance 1e-3

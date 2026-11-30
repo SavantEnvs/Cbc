@@ -1,0 +1,1 @@
+-preprocess sos -direction max -allowableGap 0.5 -feasibilityPump off -logLevel 3
